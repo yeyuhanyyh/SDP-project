@@ -1,0 +1,16 @@
+Vincent Froese and Christoph Hertrich. Training neural networks is np-hard in fixed dimension.
+Advances in Neural Information Processing Systems, 36, 2023.
+
+Vincent Froese, Christoph Hertrich, and Rolf Niedermeier. The computational complexity of ReLU
+network training parameterized by data dimensionality. Journal of Artificial Intelligence Re-
+search, 74:1775–1790, 2022.
+
+Vincent Froese, Moritz Grillo, Christoph Hertrich, and Martin Skutella. Open problem: Fixed-
+parameter tractability of zonotope problems. In Proceedings of Thirty Eighth Conference on
+Learning Theory, volume 291 of Proceedings of Machine Learning Research, pp. 6210–6214.
+PMLR, 2025a.
+
+Vincent Froese, Moritz Grillo, and Martin Skutella. Complexity of injectivity and verification of
+relu neural networks (extended abstract). In Proceedings of Thirty Eighth Conference on Learn-
+ing Theory, volume 291 of Proceedings of Machine Learning Research, pp. 2188–2189. PMLR,
+2025b.
